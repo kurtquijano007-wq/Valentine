@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine Invite 💖</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+        color: #fff;
+    }
+
+    .slide {
+        display: none;
+        padding: 30px;
+    }
+
+    .active {
+        display: block;
+    }
+
+    h1 {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    p {
+        font-size: 20px;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 18px;
+        border: none;
+        border-radius: 30px;
+        margin: 10px;
+        cursor: pointer;
+    }
+
+    .yes {
+        background-color: #4CAF50;
+        color: white;
+    }
+
+    .no {
+        background-color: #f44336;
+        color: white;
+    }
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1 -->
+<div class="slide active" id="slide1">
+    <h1>💕 Hi Shanelle Enesperos 💕</h1>
+    <p>May tanong lang ako…</p>
+    <button class="yes" onclick="nextSlide(2)">Next 👉</button>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="slide" id="slide2">
+    <h1>Shanelle, will you be my Valentine? 💖</h1>
+    <button class="yes" onclick="nextSlide(3)">YES 💕</button>
+    <button class="no" onclick="nextSlide(4)">NO 💔</button>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="slide" id="slide3">
+    <h1>YAY!! 💘</h1>
+    <p>Date confirmed 🥰</p>
+    <p>Valentine’s Day is ours 💐</p>
+    <p>Thank you for saying YES, Shanelle 💖</p>
+    <p>I love you 💕</p>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="slide" id="slide4">
+    <h1>Ay grabe ka 😭</h1>
+    <p>Hindi pwede ang NO 😏</p>
+    <button class="yes" onclick="nextSlide(3)">Sige na nga YES 💕</button>
+</div>
+
+<script>
+function nextSlide(number) {
+    document.querySelectorAll('.slide').forEach(slide => {
+        slide.classList.remove('active');
+    });
+    document.getElementById('slide' + number).classList.add('active');
+}
+</script>
+
+</body>
+</html>
